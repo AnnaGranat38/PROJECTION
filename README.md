@@ -6,7 +6,9 @@
 
 **🛠 Навыки:** Power BI (DAX, Power Query, моделирование) · SQL (CTE, оконные функции) · PostgreSQL · Metabase · Excel/Power Query · Superset · ClickHouse (базово)
 
-**📬 Связь:** anngranat@ya.ru @Granat_Anna
+**📬 Связь:** 
+anngranat@ya.ru 
+@Granat_Anna
 
 ---
 
