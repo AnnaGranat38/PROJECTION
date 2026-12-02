@@ -6,10 +6,8 @@
 
 **🛠 Навыки:** Power BI (DAX, Power Query, моделирование) · SQL (CTE, оконные функции) · PostgreSQL · Metabase · Excel/Power Query · Superset · ClickHouse (базово)
 
-**📬 Связь:** 
-anngranat@ya.ru 
+**📬 Связь:** [anngranat@ya.ru](mailto:anngranat@ya.ru) · [Telegram: @Granat_Anna](https://t.me/Granat_Anna)
 
-@Granat_Anna
 
 ---
 
@@ -17,7 +15,7 @@ anngranat@ya.ru
 
 **Стек:** Power BI · DAX · Power Query
 
-Обзор сети 
+*Обзорная страница дашборда:*
 
 <img width="1313" height="747" alt="image" src="https://github.com/user-attachments/assets/df92fe52-7930-4992-b739-c8be1cdda990" />
 
@@ -38,7 +36,7 @@ anngranat@ya.ru
 
 **Стек:** PostgreSQL · SQL · Metabase
 
-Сегментация клиентов
+*Сегментация клиентов:*
 
 <img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/64f3e181-234d-4dc6-a24b-0ccd678ad843" />
 
@@ -52,7 +50,7 @@ anngranat@ya.ru
   - Границы сегментов обоснованы данными, а не «на глаз»: пороги recency и frequency взяты из распределений и перцентилей, порог monetary — из ABC-анализа (группа A — 35,8% клиентов даёт 80% выручки — закон Парето подтвердился).
   - Для каждой группы сформирована своя механика: от welcome-кампании для новичков до персональной программы для VIP.
     
-🔗 [Дашборд в Metabase](ссылка) · [Файлы проекта](RFM_ANALYSIS)
+🔗 [Файлы проекта](RFM_ANALYSIS)
 
 ---
 
@@ -60,9 +58,9 @@ anngranat@ya.ru
 
 **Стек:** PostgreSQL · SQL · Metabase
 
-ABC/XYZ матрица
+*ABC/XYZ матрица:*
 
-<img width="2000" height="5445" alt="image" src="https://github.com/user-attachments/assets/7776c27d-9a79-423f-a6cf-17659a43a103" />
+<img width="1252" height="410" alt="image" src="https://github.com/user-attachments/assets/db6230e1-47b1-49ac-b061-aa3f41bbd645" />
 
 
 - **Задача.** Ассортимент аптеки разнородный: часть позиций даёт основную прибыль, часть — почти нулевую. Как управлять закупками и ассортиментом?
@@ -73,7 +71,7 @@ ABC/XYZ матрица
   - **Стабильных товаров (X) всего 18,4%** — это ограничивает точность долгосрочного планирования; предложены меры по стабилизации спроса (лояльность, регулярные промо, контроль наличия).
   - **Установлен ритм контроля:** ежеквартальный пересмотр матрицы с корректировкой границ XYZ под рыночную ситуацию.
 
-🔗 [Дашборд в Metabase](ссылка) · [Файлы проекта](ABC_XYZ_ANALYSIS)
+🔗 [Файлы проекта](ABC_XYZ_ANALYSIS)
 
 ---
 
@@ -81,7 +79,7 @@ ABC/XYZ матрица
 
 **Стек:** Excel · сводные · аналитическая записка
 
-Дашборд Excel
+*Дашборд Excel:*
 
 <img width="2000" height="1494" alt="image" src="https://github.com/user-attachments/assets/01e5b235-1099-4dca-8430-57b0215d565e" />
 
