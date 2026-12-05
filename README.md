@@ -2,7 +2,7 @@
 
 8 лет практики в аналитике продаж FMCG (PepsiCo, дистрибьюторская сеть):
 сверка данных между системами, план-фактный анализ, постановка ТЗ для ИТ.
-Сейчас — полный BI-стек: Power BI, SQL (PostgreSQL), Power Query, DAX, Metabase.
+Сейчас стек: Power BI, SQL (PostgreSQL), Power Query, DAX, Metabase.
 
 **🛠 Навыки:** Power BI (DAX, Power Query, моделирование) · SQL (CTE, оконные функции) · PostgreSQL · Metabase · Excel/Power Query · Superset · ClickHouse (базово)
 
