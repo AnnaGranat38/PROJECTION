@@ -79,5 +79,6 @@ ABC/XYZ-анализ ассортимента: накопленная выруч
 |---|---|
 | SQL (PostgreSQL) | Оконные функции, CTE, когортный анализ, ABC/XYZ, RFM |
 | Superset | BI-дашборды, Jinja-шаблоны SQL, native- и cross-фильтры |
+| Superset | BI-дашборды |
 | Power BI | Дашборды, DAX-меры, Power Query |
 | Excel | Сводные таблицы, сложные формулы, прогнозирование |
