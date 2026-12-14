@@ -23,8 +23,18 @@
 
 Ключевые показатели рынка с динамикой к предыдущему периоду и мини-графиками: выручка, количество проданных позиций, уникальные SKU, средний чек, наполняемость чека, частота заказа, % ассортимента без движения.
 
+<img width="1126" height="526" alt="image" src="https://github.com/user-attachments/assets/2d73a59f-2c94-4cd0-8e46-61c6ddfe63ad" />
+
+
 - **Сравнительная динамика суммы и количества заказов** — двухосевой линейный график: показывает, когда выручка растёт за счёт заказов, а когда за счёт подорожания корзины.
+
+<img width="1125" height="370" alt="image" src="https://github.com/user-attachments/assets/d20d00b8-f791-450b-8e1d-804d7eda5416" />
+
+  
 - **Распределение продаж по категориям** — доля Electronics, Books, Fashion.
+
+<img width="1120" height="377" alt="image" src="https://github.com/user-attachments/assets/ddd136eb-225e-4345-9079-b0e032bc4fb8" />
+
 
 ### 🚨 Страница 2 — Самовыкупы
 
@@ -39,8 +49,22 @@
 **Что отображено:**
 
 - карточки-метрики по подозрительным селлерам (11 за весь период, 7 за текущий) с динамикой к предыдущему периоду;
+
+<img width="1119" height="463" alt="image" src="https://github.com/user-attachments/assets/bae2c61c-815a-43e9-b92b-0eeecbc907b6" />
+
 - список подозрительных селлеров и детальные таблицы по каждой эвристике: дата, ID, магазин, адрес, «вчера / сегодня», коэффициент;
+
+<img width="1118" height="433" alt="image" src="https://github.com/user-attachments/assets/e5cfaedc-7040-4b15-ba8b-d0b1bd4cfefb" />
+
+<img width="1119" height="429" alt="image" src="https://github.com/user-attachments/assets/1987fe10-a241-4344-8a87-ed0bc8041a32" />
+
+ 
 - вкладки «Выручка и средний чек в динамике» и «Кол-во заказов в динамике» — для проверки подозрений и мониторинга.
+
+<img width="1115" height="422" alt="image" src="https://github.com/user-attachments/assets/1bac43b3-a07d-404e-a53f-1486a7e78f96" />
+
+<img width="1115" height="414" alt="image" src="https://github.com/user-attachments/assets/7b20b8c3-9e1b-4ed0-9a75-22a8a9ec49ab" />
+
 
 Принцип страницы: сигнал convincing, когда сходятся несколько эвристик одновременно — одиночный признак чаще всего ложный.
 
@@ -49,21 +73,57 @@
 Задача — не дать рынку монополизироваться и показать новым селлерам, что приходить выгодно. Срезы: месяц, квартал, год. Фильтры: период, категория.
 
 - **ТОП-10 селлеров по выручке** с группировкой остальных в «Другие» — сразу видно масштаб хвоста;
+
+<img width="1129" height="416" alt="image" src="https://github.com/user-attachments/assets/db0e5dff-db48-40ff-811c-ffb61f1b42de" />
+
 - **ТОП категорий по продажам** — Fashion, Books, Electronics;
+
+<img width="1126" height="338" alt="image" src="https://github.com/user-attachments/assets/b80d864d-f4c2-48f6-b410-6d67714db6dc" />
+
 - **ABC-анализ селлеров** по выручке и по количеству товаров, с общей категорией (A/A, B/A, C/B…): селлер с выручкой группы A, но количеством группы C — это узкий дорогой ассортимент;
+
+<img width="1130" height="408" alt="image" src="https://github.com/user-attachments/assets/d609e06d-4114-404c-871a-c7651052a05a" />
+
 - **Распределение селлеров по выручке** (гистограмма) — наглядно видно, на какой выручке сидит большинство;
+
+<img width="1105" height="429" alt="image" src="https://github.com/user-attachments/assets/8da9cadc-c233-4441-bd47-998e4ad4162a" />
+
 - три карточки-индикатора: % селлеров с выручкой > 50 000 ₽ в первый месяц, % без продаж за последние 3 месяца, % без продаж никогда.
+
+<img width="1130" height="312" alt="image" src="https://github.com/user-attachments/assets/a76fbb6d-d56c-4e1c-8e04-cd379d5667c3" />
+
 
 ### ⭐ Страница 4 — Удовлетворенность клиентов
 
 Оценки — опережающая метрика: плохие отзывы появляются раньше, чем падает выручка.
 
-- **Распределение оценок** (1–5);
+- **Распределение оценок** (1–5) и **Средняя оценка по категориям**;
+
+<img width="1124" height="400" alt="image" src="https://github.com/user-attachments/assets/cb9d5e20-2017-47f5-b702-87674805a25c" />
+
 - **Динамика средней оценки** с пунктирной линией-бенчмарком «средняя за всё время» — приём из ТЗ: сразу видно, где текущая оценка отклоняется от базовой, а где это просто шум;
-- **Средняя оценка по категориям**, **ТОП-5 категорий** и **ТОП-30 селлеров** с самыми высокими и самыми низкими оценками;
+
+<img width="1118" height="446" alt="image" src="https://github.com/user-attachments/assets/49250f33-2912-4be9-8439-033ead8315d0" />
+
+- **ТОП-5 категорий** и **ТОП-30 селлеров** с самыми высокими и самыми низкими оценками;
+
+<img width="1130" height="444" alt="image" src="https://github.com/user-attachments/assets/24cafc13-13ca-49a5-ae7d-e4cce20f1665" />
+
+<img width="1123" height="446" alt="image" src="https://github.com/user-attachments/assets/0125faad-21ea-4c87-ab6e-cf57cbed9e51" />
+
+
 - **% селлеров и % товаров со средней оценкой ниже 3,5** — готовый список для превентивной работы;
+
+<img width="1126" height="389" alt="image" src="https://github.com/user-attachments/assets/cf02c75e-dc78-45f7-9249-21202a6ca3da" />
+
 - **RFM-анализ клиентской базы** — сегментация покупателей по давности, частоте и сумме покупок;
+
+<img width="1119" height="398" alt="image" src="https://github.com/user-attachments/assets/b5691256-3fc1-456b-bece-7a0c52d9bcda" />
+
 - **Когортный анализ rolling retention** — сколько клиентов из когорты возвращаются в последующие месяцы.
+
+<img width="1113" height="428" alt="image" src="https://github.com/user-attachments/assets/fa4bb9ce-2db5-4c99-a627-9ea0377359de" />
+
 
 ## 🧮 Что сложного в расчётах
 
